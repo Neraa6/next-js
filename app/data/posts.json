@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "belajar-nextjs",
+    "title": "Belajar Next.js untuk Pemula",
+    "content": "Next.js adalah framework React untuk membuat aplikasi web modern dengan mudah."
+  },
+  {
+    "slug": "kenapa-typescript",
+    "title": "Kenapa Harus TypeScript?",
+    "content": "TypeScript membuat coding lebih aman dan produktif dengan type checking yang kuat."
+  },
+  {
+    "slug": "tailwind-dasar",
+    "title": "Dasar Tailwind CSS",
+    "content": "Tailwind CSS memungkinkan kamu membuat UI cepat dengan utility-first class."
+  }
+]
